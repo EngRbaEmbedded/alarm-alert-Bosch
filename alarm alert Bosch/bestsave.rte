@@ -1,0 +1,240 @@
+ (routes 
+  (resolution mm 100000)
+  (parser
+  )
+  (parser
+  )
+  (structure_out
+   (layer TOP (type signal)
+   )
+   (layer I1 (type signal)
+   )
+   (layer I2 (type signal)
+   )
+   (layer I3 (type signal)
+   )
+   (layer I4 (type signal)
+   )
+   (layer I5 (type signal)
+   )
+   (layer I6 (type signal)
+   )
+   (layer I7 (type signal)
+   )
+   (layer I8 (type signal)
+   )
+   (layer I9 (type signal)
+   )
+   (layer I10 (type signal)
+   )
+   (layer I11 (type signal)
+   )
+   (layer I12 (type signal)
+   )
+   (layer I13 (type signal)
+   )
+   (layer I14 (type signal)
+   )
+   (layer BOT (type signal)
+   )
+  )
+  (library_out
+  (padstack $VIA_POWER
+   (shape (circ TOP 127000 0 0))
+   (shape (circ I1 127000 0 0))
+   (shape (circ I2 127000 0 0))
+   (shape (circ I3 127000 0 0))
+   (shape (circ I4 127000 0 0))
+   (shape (circ I5 127000 0 0))
+   (shape (circ I6 127000 0 0))
+   (shape (circ I7 127000 0 0))
+   (shape (circ I8 127000 0 0))
+   (shape (circ I9 127000 0 0))
+   (shape (circ I10 127000 0 0))
+   (shape (circ I11 127000 0 0))
+   (shape (circ I12 127000 0 0))
+   (shape (circ I13 127000 0 0))
+   (shape (circ I14 127000 0 0))
+   (shape (circ BOT 127000 0 0))
+  )
+  (padstack $VIA_SIGNAL
+   (shape (circ TOP 127000 0 0))
+   (shape (circ I1 127000 0 0))
+   (shape (circ I2 127000 0 0))
+   (shape (circ I3 127000 0 0))
+   (shape (circ I4 127000 0 0))
+   (shape (circ I5 127000 0 0))
+   (shape (circ I6 127000 0 0))
+   (shape (circ I7 127000 0 0))
+   (shape (circ I8 127000 0 0))
+   (shape (circ I9 127000 0 0))
+   (shape (circ I10 127000 0 0))
+   (shape (circ I11 127000 0 0))
+   (shape (circ I12 127000 0 0))
+   (shape (circ I13 127000 0 0))
+   (shape (circ I14 127000 0 0))
+   (shape (circ BOT 127000 0 0))
+  )
+  )
+  (network_out
+   (Net #00000 
+   (rule
+   )
+   (wire (path TOP 30480  -1609000 568000 -1609000 254000 -2032000 254000
+     -2032000 -63500 -2286000 -63500)
+    (connect (terminal smd C2-1) (terminal wire))
+   )
+   (wire (path TOP 30480  -2620000 608000 -2620000 444500 -2286000 444500
+     -2286000 -63500)
+    (connect (terminal smd R2-1) (terminal wire))
+   )
+   (wire (path TOP 30480  -2286000 -63500 -2286000 -630000 -2490000 -630000)
+    (connect (terminal wire) (terminal smd Q1-1))
+   )
+   )
+   (Net #00001 
+   (rule
+   )
+   (wire (path TOP 30480  -2685000 -695000 -2857500 -695000 -2857500 -825500
+     -2603500 -825500 -2603500 -1333500 -1206500 -1333500 -1206500 -762000
+     -1587500 -762000)
+    (connect (terminal smd Q1-2) (terminal wire))
+   )
+   (wire (path TOP 30480  -1844320 -968000 -1793860 -968000 -1793860 -762000
+     -1587500 -762000)
+    (connect (terminal smd C1-0) (terminal wire))
+   )
+   (wire (path TOP 30480  -1587500 -762000 -1532000 -762000 -1532000 -434000)
+    (connect (terminal wire) (terminal pin D1-1))
+   )
+   )
+   (Net #00002 
+   (rule
+   )
+   (wire (path TOP 30480  -3022000 -282000 -3111500 -282000 -3111500 -571500
+     -2587500 -571500 -2587500 -760000 -2490000 -760000)
+    (connect (terminal smd Q3-2) (terminal smd Q1-0))
+   )
+   (wire (path TOP 30480  -2490000 -760000 -2222500 -760000 -2222500 -646000
+     -2077000 -646000)
+    (connect (terminal smd Q1-0) (terminal smd Q2-0))
+   )
+   )
+   (Net #00003 
+   (rule
+   )
+   (wire (path TOP 30480  -1443000 -968000 -1443000 -1193000 -2077000 -1193000)
+    (connect (terminal smd C1-1) (terminal wire))
+   )
+   (wire (path TOP 30480  -2077000 -776000 -2077000 -1193000)
+    (connect (terminal smd Q2-1) (terminal wire))
+   )
+   (wire (path TOP 30480  -2420000 -1193000 -2420000 -1193001 -2286000 -1193001
+     -2286000 -1193000 -2077000 -1193000)
+    (connect (terminal smd R1-1) (terminal wire))
+   )
+   )
+   (Net #00004 
+   (rule
+   )
+   (wire (path TOP 30480  -1825040 90000 -1207680 90000 -1207680 568000)
+    (connect (terminal smd R4-1) (terminal smd C2-0))
+   )
+   (wire (path TOP 30480  -1882000 -711000 -1882000 -635000 -1825040 -635000
+     -1825040 90000)
+    (connect (terminal smd Q2-2) (terminal smd R4-1))
+   )
+   )
+   (Net #00005 
+   (rule
+   )
+   (wire (path TOP 30480  -3494000 630000 -4191000 630000 -4191000 -1193000
+     -2734960 -1193000)
+    (connect (terminal pin J3-0) (terminal smd R1-0))
+   )
+   (wire (path TOP 30480  -3410000 14720 -3619500 14720 -3619500 160000
+     -3940000 160000)
+    (connect (terminal smd R5-0) (terminal pin J1-0))
+   )
+   (wire (path TOP 30480  -2150000 495040 -2150000 635000 -2286000 635000
+     -2286000 762000 -2934960 762000 -2934960 608000)
+    (connect (terminal smd R3-0) (terminal smd R2-0))
+   )
+   (wire (path TOP 30480  -3494000 630000 -3494000 317500 -3410000 317500
+     -3410000 14720)
+    (connect (terminal pin J3-0) (terminal smd R5-0))
+   )
+   (wire (path TOP 30480  -3494000 630000 -3494000 825500 -3048000 825500
+     -3048000 608000 -2934960 608000)
+    (connect (terminal pin J3-0) (terminal smd R2-0))
+   )
+   (wire (path TOP 30480  -2140000 90000 -2150000 90000 -2150000 495040)
+    (connect (terminal smd R4-0) (terminal smd R3-0))
+   )
+   )
+   (Net #00006 
+   (rule
+   )
+   (wire (path TOP 30480  -1532000 -180000 -1079500 -180000 -1079500 810000
+     -2150000 810000)
+    (connect (terminal pin D1-0) (terminal smd R3-1))
+   )
+   )
+   (Net #00007 
+   (rule
+   )
+   (wire (path TOP 30480  -2857500 -127000 -3302000 -127000 -3302000 -198640
+     -3410000 -198640)
+    (connect (terminal wire) (terminal smd R5-1))
+   )
+   (wire (path TOP 30480  -3380000 -785040 -3410000 -785040 -3410000 -198640)
+    (connect (terminal smd R7-0) (terminal smd R5-1))
+   )
+   (wire (path TOP 30480  -2667000 -217000 -2667000 -127000 -2857500 -127000)
+    (connect (terminal wire) (terminal wire))
+   )
+   (wire (path TOP 30480  -2857500 -127000 -2857500 -63500 -2930000 -63500
+     -2930000 86640)
+    (connect (terminal wire) (terminal smd R6-1))
+   )
+   (wire (path TOP 30480  -2394000 -198640 -2394000 -217000 -2667000 -217000)
+    (connect (terminal smd R8-1) (terminal wire))
+   )
+   (wire (path TOP 30480  -2827000 -217000 -2827000 -217001 -2730500 -217001
+     -2730500 -217000 -2667000 -217000)
+    (connect (terminal smd Q3-1) (terminal wire))
+   )
+   )
+   (Net #00009 
+   (rule
+   )
+   (wire (path TOP 30480  -2394000 14720 -2394000 190500 -2930000 190500
+     -2930000 300000)
+    (connect (terminal smd R8-0) (terminal smd R6-0))
+   )
+   (wire (path TOP 30480  -3240000 630000 -3240000 300000 -2930000 300000)
+    (connect (terminal pin J3-1) (terminal smd R6-0))
+   )
+   )
+   (Net #00010 
+   (rule
+   )
+   (wire (path TOP 30480  -3940000 -840000 -3940000 -1100000 -3380000 -1100000)
+    (connect (terminal pin J2-0) (terminal smd R7-1))
+   )
+   )
+   (Net GND 
+   (rule
+   )
+   (wire (path TOP 30480  -3940000 -586000 -3633735 -586000 -3633735 -889000
+     -3238500 -889000 -3238500 -190500 -2921000 -190500 -2921000 -347000
+     -2827000 -347000)
+    (connect (terminal pin J2-1) (terminal smd Q3-0))
+   )
+   (wire (path TOP 30480  -3940000 414000 -4127500 414000 -4127500 -254000
+     -3940000 -254000 -3940000 -586000)
+    (connect (terminal pin J1-1) (terminal pin J2-1))
+   )
+   )
+  )
+ )
